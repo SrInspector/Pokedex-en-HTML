@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Pokédex</h1>
+            <p>Encuentra información de tu Pokémon favorito</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="pokemonInput" placeholder="Nombre o número del Pokémon" autocomplete="off">
+                <button id="searchBtn">Buscar</button>
+            </div>
+
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Buscando</p>
+            </div>
+
+            <div id="errorMensaje" class="error-msg hidden">
+                Pokémon no encontrado, intente nuevamente.
+            </div>
+
+            <div id="pokemonCard" class="card hidden">
+                <div class="card-header">
+                    <h2 id="pokeName">--</h2>
+                    <span id="pokeId" class="badge">#--</span>
+                </div>
+                <div class="image-container">
+                    <img id="pokeImage" src="" alt="Sprite del Pokémon">
+                </div>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="label">Tipos</span>
+                        <div id="pokeTypes" class="types-container"></div>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Peso</span>
+                        <span id="pokePeso" class="value">-- kg</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Altura</span>
+                        <span id="pokeAltura" class="value">-- m</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
